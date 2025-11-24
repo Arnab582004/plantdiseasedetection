@@ -1,0 +1,11 @@
+Train/
+Validation/
+Test/
+
+*.h5
+__pycache__/
+*.pyc
+env/
+venv/
+.DS_Store
+.vscode/
